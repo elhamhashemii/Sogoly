@@ -1,0 +1,2 @@
+import { Controller, Get, Param, Post, Body } from '@nestjs/common'; import { ProvidersService } from './providers.service';
+@Controller('providers') export class ProvidersController { constructor(private readonly service:ProvidersService){} @Get() list(){return this.service.list();} @Get(':slug') get(@Param('slug') slug:string){return this.service.get(slug);} @Post() create(@Body() body:any){return this.service.create(body);} }
