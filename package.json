@@ -2,8 +2,8 @@
   "name": "sogoly",
   "private": true,
   "scripts": {
-    "dev": "concurrently \"npm --prefix frontend run dev\" \"npm --prefix backend run start:dev\"",
-    "build": "npm --prefix frontend run build && npm --prefix backend run build"
+    "dev": "concurrently \"pnpm --dir frontend dev\" \"pnpm --dir backend start:dev\"",
+    "build": "pnpm --dir frontend build && pnpm --dir backend build"
   },
   "devDependencies": { "concurrently": "^9.1.2" }
 }
